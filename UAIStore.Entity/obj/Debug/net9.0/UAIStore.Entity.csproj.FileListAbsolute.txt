@@ -1,0 +1,11 @@
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Entity\bin\Debug\net9.0\UAIStore.Entity.deps.json
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Entity\bin\Debug\net9.0\UAIStore.Entity.dll
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Entity\bin\Debug\net9.0\UAIStore.Entity.pdb
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Entity\obj\Debug\net9.0\UAIStore.Entity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Entity\obj\Debug\net9.0\UAIStore.Entity.AssemblyInfoInputs.cache
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Entity\obj\Debug\net9.0\UAIStore.Entity.AssemblyInfo.cs
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Entity\obj\Debug\net9.0\UAIStore.Entity.csproj.CoreCompileInputs.cache
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Entity\obj\Debug\net9.0\UAIStore.Entity.dll
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Entity\obj\Debug\net9.0\refint\UAIStore.Entity.dll
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Entity\obj\Debug\net9.0\UAIStore.Entity.pdb
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Entity\obj\Debug\net9.0\ref\UAIStore.Entity.dll

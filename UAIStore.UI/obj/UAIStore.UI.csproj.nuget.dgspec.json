@@ -1,0 +1,379 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.UI\\UAIStore.UI.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.BLL\\UAIStore.BLL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.BLL\\UAIStore.BLL.csproj",
+        "projectName": "UAIStore.BLL",
+        "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.BLL\\UAIStore.BLL.csproj",
+        "packagesPath": "C:\\Users\\Fede\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.BLL\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Fede\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.DAL\\UAIStore.DAL.csproj": {
+                "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.DAL\\UAIStore.DAL.csproj"
+              },
+              "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Entity\\UAIStore.Entity.csproj": {
+                "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Entity\\UAIStore.Entity.csproj"
+              },
+              "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Mapper\\UAIStore.Mapper.csproj": {
+                "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Mapper\\UAIStore.Mapper.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.DAL\\UAIStore.DAL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.DAL\\UAIStore.DAL.csproj",
+        "projectName": "UAIStore.DAL",
+        "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.DAL\\UAIStore.DAL.csproj",
+        "packagesPath": "C:\\Users\\Fede\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.DAL\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Fede\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Entity\\UAIStore.Entity.csproj": {
+                "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Entity\\UAIStore.Entity.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "System.Configuration.ConfigurationManager": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Entity\\UAIStore.Entity.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Entity\\UAIStore.Entity.csproj",
+        "projectName": "UAIStore.Entity",
+        "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Entity\\UAIStore.Entity.csproj",
+        "packagesPath": "C:\\Users\\Fede\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Entity\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Fede\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Mapper\\UAIStore.Mapper.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Mapper\\UAIStore.Mapper.csproj",
+        "projectName": "UAIStore.Mapper",
+        "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Mapper\\UAIStore.Mapper.csproj",
+        "packagesPath": "C:\\Users\\Fede\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Mapper\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Fede\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.DAL\\UAIStore.DAL.csproj": {
+                "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.DAL\\UAIStore.DAL.csproj"
+              },
+              "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Entity\\UAIStore.Entity.csproj": {
+                "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Entity\\UAIStore.Entity.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.UI\\UAIStore.UI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.UI\\UAIStore.UI.csproj",
+        "projectName": "UAIStore.UI",
+        "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.UI\\UAIStore.UI.csproj",
+        "packagesPath": "C:\\Users\\Fede\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.UI\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Fede\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0-windows7.0": {
+            "targetAlias": "net9.0-windows",
+            "projectReferences": {
+              "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.BLL\\UAIStore.BLL.csproj": {
+                "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.BLL\\UAIStore.BLL.csproj"
+              },
+              "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Entity\\UAIStore.Entity.csproj": {
+                "projectPath": "C:\\Users\\Fede\\Downloads\\tp-lug-12\\UAIStore.Entity\\UAIStore.Entity.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0-windows7.0": {
+          "targetAlias": "net9.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

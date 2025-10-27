@@ -1,0 +1,17 @@
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\bin\Debug\net9.0\UAIStore.Mapper.deps.json
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\bin\Debug\net9.0\UAIStore.Mapper.dll
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\bin\Debug\net9.0\UAIStore.Mapper.pdb
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\bin\Debug\net9.0\UAIStore.DAL.dll
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\bin\Debug\net9.0\UAIStore.Entity.dll
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\bin\Debug\net9.0\UAIStore.Entity.pdb
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\bin\Debug\net9.0\UAIStore.DAL.pdb
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\obj\Debug\net9.0\UAIStore.Mapper.csproj.AssemblyReference.cache
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\obj\Debug\net9.0\UAIStore.Mapper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\obj\Debug\net9.0\UAIStore.Mapper.AssemblyInfoInputs.cache
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\obj\Debug\net9.0\UAIStore.Mapper.AssemblyInfo.cs
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\obj\Debug\net9.0\UAIStore.Mapper.csproj.CoreCompileInputs.cache
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\obj\Debug\net9.0\UAIStore.50B2CE4E.Up2Date
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\obj\Debug\net9.0\UAIStore.Mapper.dll
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\obj\Debug\net9.0\refint\UAIStore.Mapper.dll
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\obj\Debug\net9.0\UAIStore.Mapper.pdb
+C:\Users\Fede\Downloads\tp-lug-12\UAIStore.Mapper\obj\Debug\net9.0\ref\UAIStore.Mapper.dll

@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\UAIStore.Entity\UAIStore.Entity.csproj" />
+    <ProjectReference Include="..\UAIStore.DAL\UAIStore.DAL.csproj" />
+    <ProjectReference Include="..\UAIStore.Mapper\UAIStore.Mapper.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
